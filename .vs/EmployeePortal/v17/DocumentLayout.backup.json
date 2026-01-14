@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\EmployeePortal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\models\\employeetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\models\\employeetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\models\\designation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\models\\designation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\migrations\\20251128175318_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\migrations\\20251128175318_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\views\\employee\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\views\\employee\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\views\\employee\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\views\\employee\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\viewmodels\\employeecreateupdateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\viewmodels\\employeecreateupdateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\views\\employee\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\views\\employee\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|d:\\projects\\employeeportal\\employeeportal\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9788FD32-BB81-4D0A-89D0-BA9B50E0BE61}|EmployeePortal\\EmployeePortal.csproj|solutionrelative:employeeportal\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeePortal\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeePortal\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAswI8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:42:40.263Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeType.cs",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Models\\EmployeeType.cs",
+              "RelativeDocumentMoniker": "EmployeePortal\\Models\\EmployeeType.cs",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Models\\EmployeeType.cs",
+              "RelativeToolTip": "EmployeePortal\\Models\\EmployeeType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:48:41.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeePortal\\Models\\Employee.cs",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeePortal\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:48:26.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Designation.cs",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Models\\Designation.cs",
+              "RelativeDocumentMoniker": "EmployeePortal\\Models\\Designation.cs",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Models\\Designation.cs",
+              "RelativeToolTip": "EmployeePortal\\Models\\Designation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:48:19.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251128175318_Mig1.cs",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Migrations\\20251128175318_Mig1.cs",
+              "RelativeDocumentMoniker": "EmployeePortal\\Migrations\\20251128175318_Mig1.cs",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Migrations\\20251128175318_Mig1.cs",
+              "RelativeToolTip": "EmployeePortal\\Migrations\\20251128175318_Mig1.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:53:18.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "EmployeePortal\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "EmployeePortal\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:34:33.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeePortal\\Program.cs",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Program.cs",
+              "RelativeToolTip": "EmployeePortal\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:49:02.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "EmployeePortal\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "EmployeePortal\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-28T17:43:49.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Employee\\Delete.cshtml",
+              "RelativeDocumentMoniker": "EmployeePortal\\Views\\Employee\\Delete.cshtml",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Employee\\Delete.cshtml",
+              "RelativeToolTip": "EmployeePortal\\Views\\Employee\\Delete.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAiwEcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T17:41:57.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Employee\\Update.cshtml",
+              "RelativeDocumentMoniker": "EmployeePortal\\Views\\Employee\\Update.cshtml",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Employee\\Update.cshtml",
+              "RelativeToolTip": "EmployeePortal\\Views\\Employee\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T17:39:47.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "EmployeePortal\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "EmployeePortal\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAiwE0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T17:36:44.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Employee\\Success.cshtml",
+              "RelativeDocumentMoniker": "EmployeePortal\\Views\\Employee\\Success.cshtml",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Employee\\Success.cshtml",
+              "RelativeToolTip": "EmployeePortal\\Views\\Employee\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T17:34:19.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "EmployeePortal\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "EmployeePortal\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T17:23:37.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Employee\\List.cshtml",
+              "RelativeDocumentMoniker": "EmployeePortal\\Views\\Employee\\List.cshtml",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\Employee\\List.cshtml",
+              "RelativeToolTip": "EmployeePortal\\Views\\Employee\\List.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T17:01:25.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeePortal\\appsettings.json",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\appsettings.json",
+              "RelativeToolTip": "EmployeePortal\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T16:53:06.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeePortal\\Services\\EmployeeService.cs",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "EmployeePortal\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:39:45.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeCreateUpdateViewModel.cs",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\ViewModels\\EmployeeCreateUpdateViewModel.cs",
+              "RelativeDocumentMoniker": "EmployeePortal\\ViewModels\\EmployeeCreateUpdateViewModel.cs",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\ViewModels\\EmployeeCreateUpdateViewModel.cs",
+              "RelativeToolTip": "EmployeePortal\\ViewModels\\EmployeeCreateUpdateViewModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:09:05.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "EmployeePortal\\appsettings.Development.json",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\appsettings.Development.json",
+              "RelativeToolTip": "EmployeePortal\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T16:53:10.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "EmployeePortal\\Models\\Department.cs",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Models\\Department.cs",
+              "RelativeToolTip": "EmployeePortal\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:34:33.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "EmployeePortal\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "EmployeePortal\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T17:09:01.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "EmployeePortal\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Projects\\EmployeePortal\\EmployeePortal\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "EmployeePortal\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T17:08:57.08Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
